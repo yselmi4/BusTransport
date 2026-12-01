@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">BusTransport</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="logout">Logout</string>
+    <string name="book_seat">Book Seat</string>
+    <string name="buy_ticket">Buy Ticket</string>
+    <string name="one_way">One Way</string>
+    <string name="round_trip">Round Trip</string>
+    <string name="card_balance">Card Balance</string>
+    <string name="all_transport">All Transport</string>
+    <string name="history">History</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="routes">Routes</string>
+    <string name="schedule">Schedule</string>
+    <string name="from">FROM</string>
+    <string name="to">TO</string>
+    <string name="total">Total</string>
+    <string name="valid_one_hour">Valid for one hour after purchase</string>
+    <string name="no_bookings">No bookings yet.</string>
+    <string name="top_up">Top up +</string>
+</resources>
