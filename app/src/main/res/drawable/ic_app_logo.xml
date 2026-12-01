@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background: Rounded Circle/Square with Gradient Feel (Solid Primary) -->
+    <path
+        android:fillColor="#1BAB7F"
+        android:pathData="M20,10 L80,10 A10,10 0 0 1 90,20 L90,80 A10,10 0 0 1 80,90 L20,90 A10,10 0 0 1 10,80 L10,20 A10,10 0 0 1 20,10" />
+
+    <!-- Modern Abstract Bus Icon (Simplified Front View) -->
+    <!-- Bus Body Shell -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,30 Q28,26 32,26 L68,26 Q72,26 72,30 L72,68 Q72,71 69,71 L31,71 Q28,71 28,68 Z" />
+
+    <!-- Upper Window / Windshield -->
+    <path
+        android:fillColor="#1BAB7F"
+        android:pathData="M32,30 L68,30 L68,48 L32,48 Z" />
+
+    <!-- Center Grill / Line -->
+    <path
+        android:strokeColor="#1BAB7F"
+        android:strokeWidth="1.5"
+        android:pathData="M35,60 L65,60" />
+
+    <!-- Headlights (Yellow/Gold) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M33,63 A3,3 0 1 1 33,63.1 Z M67,63 A3,3 0 1 1 67,63.1 Z" />
+
+    <!-- Wheels (Dark Grey/Black) -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M33,71 L42,71 L42,76 L33,76 Z M58,71 L67,71 L67,76 L58,76 Z" />
+
+    <!-- Minimalist 'B' Logo on Top (Optional Flair) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,18 L52,18 L52,22 L48,22 Z" />
+
+</vector>
