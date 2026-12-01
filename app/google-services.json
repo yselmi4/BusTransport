@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "366795229071",
+    "project_id": "bustransport-cfda4",
+    "storage_bucket": "bustransport-cfda4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:366795229071:android:829924a216fe34c3576dfa",
+        "android_client_info": {
+          "package_name": "com.example.bustransport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTjb226mfTMFHquLvNoZQqca9qbPwv2io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
